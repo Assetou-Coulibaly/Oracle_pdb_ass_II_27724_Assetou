@@ -34,3 +34,15 @@
 ## Integrity statement
 All work submitted is my own. No external help or AI tools were used for commands.
 
+
+## Final Checklist
+
+- [x] Correct PDB names used
+- [x] User created inside the PDB
+- [x] Temporary PDB created and dropped
+- [x] OEM dashboard Screeshot included
+- [x] GitHub repository is PUBLIC
+- [x] README is clear and professional
+- [x] Deadline respected
+          
+
